@@ -9,4 +9,4 @@
 2. **克隆项目**:
    ```bash
    git clone [https://github.com/yourname/open-claude.git](https://github.com/yourname/open-claude.git)
-   
+   你好啊，我就是随便用用
